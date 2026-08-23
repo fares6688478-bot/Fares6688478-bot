@@ -90,7 +90,7 @@ The goal is practical ability, not certificate collecting.
 
 ## Education
 
-**Amity Online — BCA (Cloud & Security)**  
+**BCA — Cloud & Security**  
 January 2027 – December 2029
 
 Alongside the degree, I am building a specialized cloud-security portfolio through hands-on labs, projects and industry certifications.
