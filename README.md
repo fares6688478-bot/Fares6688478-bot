@@ -2,136 +2,114 @@
 
 ### Cloud Security Engineer in training
 
-**Cloud Security · IAM · Zero Trust · DevSecOps**
+**Cloud Security · IAM · Zero Trust**
 
-I am building toward a career in cloud security with a focused, hands-on path across cloud platforms, identity, security engineering, detection, infrastructure as code, and DevSecOps.
+I am building a focused career in cloud security, with an emphasis on securing cloud environments, identity, access control, and practical security engineering.
 
-My approach is simple: **learn the fundamentals, build the lab, document the work, and prove the skill.**
+My focus is hands-on: learn the fundamentals, build, test, document, and improve.
 
 ---
 
-## Current Focus
+## Focus
 
-- Cloud security fundamentals
-- Identity and Access Management (IAM)
-- Zero Trust architecture
-- Linux and Windows security
+- Cloud Security
+- Identity & Access Management (IAM)
+- Zero Trust
+- AWS & Microsoft Azure
+- Networking
+- Linux & Windows
 - Active Directory / Microsoft Entra ID
-- AWS and Azure security
-- Networking and cloud networking
-- Python and PowerShell automation
-- Terraform and Infrastructure as Code security
-- Docker, CI/CD and DevSecOps
-- Security monitoring, detection and incident response
+- Python & PowerShell
+- Security monitoring & incident response
+- Infrastructure security & automation
 
 ---
 
-## Roadmap
-
-My learning path is intentionally specialized rather than trying to become a generalist in everything:
-
-**Fundamentals → Security → Cloud → Engineering → Cloud Security**
-
-| Stage | Focus |
-| --- | --- |
-| Fundamentals | Networking · Linux · Windows · Active Directory · Python · PowerShell · Git |
-| Security | Security fundamentals · Web security · IAM · SIEM · Cryptography · Incident Response |
-| Cloud | AWS · Azure · Cloud networking · Cloud IAM · Logging · Monitoring |
-| Engineering | Terraform · Docker · CI/CD · Automation · DevSecOps |
-| Cloud Security | Secure architecture · Detection · Cloud IR · Hardening · Threat modeling · IaC security |
-
----
-
-## Technologies I'm Building With
+## Technical Areas
 
 **Cloud**  
-AWS · Microsoft Azure
+AWS · Microsoft Azure · Cloud Security · Cloud Architecture
 
 **Identity & Security**  
-IAM · Microsoft Entra ID · Active Directory · Zero Trust · SIEM · Incident Response
+IAM · Microsoft Entra ID · Active Directory · Zero Trust · Security Monitoring · Incident Response
 
-**Systems**  
-Linux · Windows
+**Systems & Networking**  
+Linux · Windows · Networking
 
-**Automation & Engineering**  
-Python · PowerShell · Terraform · Docker · CI/CD · Git
+**Programming & Automation**  
+Python · PowerShell · Git
 
-**Security Practice**  
-TryHackMe · Home Labs · Security Write-ups · Cloud Security Assessments
-
-> Technologies listed here represent my learning and development focus. I will only mark certifications and completed projects as completed after actually earning or finishing them.
+**Hands-on Practice**  
+TryHackMe · Home Labs · Security Labs · Technical Write-ups
 
 ---
 
-## Projects
+## Selected Work
 
-I am building a portfolio of practical security projects alongside my studies. Completed projects will be added here with architecture, implementation details, security decisions, testing, findings and lessons learned.
+I am building practical projects around cloud security and identity. Completed work will be published with enough technical detail to demonstrate what I actually built and learned.
 
-### Planned Portfolio Projects
+Current portfolio direction includes:
 
-- **Home Security Lab** — Linux, Windows, networking, identity and security experimentation
-- **AWS Security Assessment** — cloud configuration review, IAM analysis, logging and security findings
-- **Azure IAM & Zero Trust Lab** — identity controls, least privilege and access design
-- **Security Monitoring & Incident Response Lab** — detection, investigation and response workflows
-- **Terraform Secure Infrastructure** — Infrastructure as Code with security controls and validation
-- **Cloud Security Capstone** — an end-to-end cloud security project combining IAM, monitoring, hardening, automation and incident response
+- Cloud security assessments
+- IAM and Zero Trust labs
+- Security monitoring and investigation
+- Cloud architecture and hardening
+- Practical security automation
+- A final cloud-security portfolio project
 
-Projects will be linked here as they are genuinely completed.
+Projects are added as they are genuinely completed.
 
 ---
 
-## Certifications & Learning
+## Certifications
 
-### Targeted / In Progress
+My certification path is deliberately limited to credentials that support the cloud-security direction:
 
-- ISC2 Certified in Cybersecurity (CC)
-- Fortinet introductory cybersecurity training
+- Google Cybersecurity Professional Certificate
 - CompTIA Security+
-- AWS certifications aligned with the cloud-security path
-- Microsoft security certifications aligned with IAM, cloud security and security operations
+- AWS Certified Solutions Architect – Associate
+- Microsoft Certified: Azure Security Engineer Associate (AZ-500)
+- Microsoft Certified: Security Operations Analyst Associate (SC-200)
 
-Certifications will be added to the completed section only after they are actually earned.
+Only earned certifications will be marked as completed.
 
 ---
 
-## Hands-On Practice
+## Hands-on Development
 
 - TryHackMe — long-term target: **Top 1%**
-- Linux and networking labs
-- Windows / Active Directory labs
+- Security labs and write-ups
+- Linux and Windows practice
+- Networking practice
 - Cloud security labs
-- Security write-ups and technical documentation
 - Home lab development
 
-The goal is not to collect badges. The goal is to build enough practical ability that the work can be inspected.
+The goal is practical ability, not certificate collecting.
 
 ---
 
 ## Education
 
-**BCA — Cyber Security & AI**  
-Building a strong academic foundation while following a specialized cloud-security path through independent labs, projects and industry certifications.
+**Amity Online — BCA (Cloud & Security)**  
+January 2027 – December 2029
+
+Alongside the degree, I am building a specialized cloud-security portfolio through hands-on labs, projects and industry certifications.
 
 ---
 
-## What I'm Working Toward
+## Career Direction
 
-> **Cloud Security Engineer** specializing in **Cloud Security, IAM, Zero Trust and DevSecOps**.
+> **Cloud Security Engineer** with a specialization in **Cloud Security, IAM and Zero Trust**.
 
-Long term, I want to work on securing cloud environments through strong identity controls, least-privilege access, secure infrastructure, detection and response, automation, and continuous security improvement.
+I am intentionally keeping the public profile focused. The full learning roadmap, sequencing and personal study strategy are not reproduced here; this profile is for showing the skills and work that result from it.
 
 ---
 
-## GitHub Philosophy
+## GitHub
 
-I use GitHub as a technical portfolio, not a place to collect random repositories.
+This account is being built as a technical portfolio. Repositories will prioritize real work, clear documentation and reproducible results.
 
-- Build instead of only watching tutorials.
-- Document the reasoning behind security decisions.
-- Keep projects reproducible.
-- Commit meaningful work.
-- Never publish secrets or credentials.
-- Improve projects as my skills develop.
+No credentials, secrets or private information will be committed.
 
 ---
 
@@ -139,8 +117,4 @@ I use GitHub as a technical portfolio, not a place to collect random repositorie
 
 **GitHub:** [fares6688478-bot](https://github.com/fares6688478-bot)
 
-More professional links will be added as they are established.
-
----
-
-*Building the skills first. Proving them through the work.*
+*Building toward cloud security through consistent hands-on work.*
