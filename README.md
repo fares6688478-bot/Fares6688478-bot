@@ -118,3 +118,7 @@ No credentials, secrets or private information will be committed.
 **GitHub:** [fares6688478-bot](https://github.com/fares6688478-bot)
 
 *Building toward cloud security through consistent hands-on work.*
+
+## Practical Linux Portfolio
+
+Hands-on Linux administration labs are documented in the [Linux Administration Portfolio](./linux-administration/). Labs are marked in progress until executed and verified on a real test system.
